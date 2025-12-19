@@ -1,0 +1,64 @@
+:root {
+  --bg: #e0e5ec;
+  --text: #4a4a4a;
+  --shadow-light: #ffffff;
+  --shadow-dark: #a3b1c6;
+  --primary: #6d5dfc;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.neu-box {
+  background: var(--bg);
+  box-shadow: 9px 9px 16px var(--shadow-dark), -9px -9px 16px var(--shadow-light);
+  border-radius: 20px;
+  padding: 20px;
+  border: none;
+}
+
+.neu-btn {
+  background: var(--bg);
+  box-shadow: 5px 5px 10px var(--shadow-dark), -5px -5px 10px var(--shadow-light);
+  border-radius: 50px;
+  padding: 10px 20px;
+  border: none;
+  color: var(--text);
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.neu-btn:active {
+  box-shadow: inset 5px 5px 10px var(--shadow-dark), inset -5px -5px 10px var(--shadow-light);
+}
+
+.neu-btn.primary {
+  color: var(--primary);
+}
+
+.neu-input {
+  background: var(--bg);
+  box-shadow: inset 5px 5px 10px var(--shadow-dark), inset -5px -5px 10px var(--shadow-light);
+  border-radius: 50px;
+  padding: 12px 20px;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: var(--text);
+}
+
+.container { max-width: 1000px; margin: 0 auto; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.toolbar { display: flex; gap: 15px; margin-bottom: 20px; flex-wrap: wrap; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ccc; font-size: 0.9em; }
+select { appearance: none; cursor: pointer; }
